@@ -1,6 +1,4 @@
-# Authentication API
-
-## POST /api/login
+# POST /api/login
 **Request:**
 ```json
 {

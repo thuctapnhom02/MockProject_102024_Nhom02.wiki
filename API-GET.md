@@ -1,4 +1,4 @@
-# GET /api/{object}/{id}
+# GET /api/get{Object}/{id}
 **Request Header:**
 ```
 Content-Type: application/json Authorization: Bearer your_access_token

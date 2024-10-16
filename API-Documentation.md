@@ -1,8 +1,6 @@
-# API Documentation
+# Authentication API
 
-## Authentication API
-
-### POST /api/login
+## POST /api/login
 **Request:**
 ```json
 {

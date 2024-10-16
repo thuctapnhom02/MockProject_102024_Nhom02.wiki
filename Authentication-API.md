@@ -35,7 +35,7 @@ Content-Type: application/json
 }
 ```
 **Response:**
-#### Success
+ Success
 ```json
 {
   "status": "success",
@@ -50,7 +50,7 @@ Content-Type: application/json
   "message": "Login success!"
 }
 ```
-### Error
+ Error
 ```json
 {
   "status": "error",
